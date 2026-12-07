@@ -1,0 +1,98 @@
+{
+  "cap": {
+    "name": "cap",
+    "width": 1024,
+    "height": 1024,
+    "aspectRatio": "1024 / 1024",
+    "avifSrcSet": "/media/cap-240.avif 240w, /media/cap-480.avif 480w, /media/cap-960.avif 960w",
+    "webpSrcSet": "/media/cap-240.webp 240w, /media/cap-480.webp 480w, /media/cap-960.webp 960w",
+    "defaultAvif": "/media/cap-960.avif",
+    "defaultWebp": "/media/cap-960.webp",
+    "mobileWebp": "/media/cap-240.webp",
+    "mobileAvif": "/media/cap-240.avif"
+  },
+  "cloth": {
+    "name": "cloth",
+    "width": 1024,
+    "height": 1024,
+    "aspectRatio": "1024 / 1024",
+    "avifSrcSet": "/media/cloth-240.avif 240w, /media/cloth-480.avif 480w, /media/cloth-960.avif 960w",
+    "webpSrcSet": "/media/cloth-240.webp 240w, /media/cloth-480.webp 480w, /media/cloth-960.webp 960w",
+    "defaultAvif": "/media/cloth-960.avif",
+    "defaultWebp": "/media/cloth-960.webp",
+    "mobileWebp": "/media/cloth-240.webp",
+    "mobileAvif": "/media/cloth-240.avif"
+  },
+  "l1": {
+    "name": "l1",
+    "width": 1376,
+    "height": 768,
+    "aspectRatio": "1376 / 768",
+    "avifSrcSet": "/media/l1-640.avif 640w, /media/l1-1080.avif 1080w",
+    "webpSrcSet": "/media/l1-640.webp 640w, /media/l1-1080.webp 1080w",
+    "defaultAvif": "/media/l1-1080.avif",
+    "defaultWebp": "/media/l1-1080.webp",
+    "mobileWebp": "/media/l1-640.webp",
+    "mobileAvif": "/media/l1-640.avif"
+  },
+  "l2": {
+    "name": "l2",
+    "width": 1376,
+    "height": 768,
+    "aspectRatio": "1376 / 768",
+    "avifSrcSet": "/media/l2-640.avif 640w, /media/l2-1080.avif 1080w",
+    "webpSrcSet": "/media/l2-640.webp 640w, /media/l2-1080.webp 1080w",
+    "defaultAvif": "/media/l2-1080.avif",
+    "defaultWebp": "/media/l2-1080.webp",
+    "mobileWebp": "/media/l2-640.webp",
+    "mobileAvif": "/media/l2-640.avif"
+  },
+  "l3": {
+    "name": "l3",
+    "width": 1376,
+    "height": 768,
+    "aspectRatio": "1376 / 768",
+    "avifSrcSet": "/media/l3-640.avif 640w, /media/l3-1080.avif 1080w",
+    "webpSrcSet": "/media/l3-640.webp 640w, /media/l3-1080.webp 1080w",
+    "defaultAvif": "/media/l3-1080.avif",
+    "defaultWebp": "/media/l3-1080.webp",
+    "mobileWebp": "/media/l3-640.webp",
+    "mobileAvif": "/media/l3-640.avif"
+  },
+  "location": {
+    "name": "location",
+    "width": 960,
+    "height": 532,
+    "aspectRatio": "960 / 532",
+    "avifSrcSet": "/media/location-480.avif 480w, /media/location-800.avif 800w",
+    "webpSrcSet": "/media/location-480.webp 480w, /media/location-800.webp 800w",
+    "defaultAvif": "/media/location-800.avif",
+    "defaultWebp": "/media/location-800.webp",
+    "mobileWebp": "/media/location-480.webp",
+    "mobileAvif": "/media/location-480.avif"
+  },
+  "perfume": {
+    "name": "perfume",
+    "width": 1024,
+    "height": 1024,
+    "aspectRatio": "1024 / 1024",
+    "avifSrcSet": "/media/perfume-240.avif 240w, /media/perfume-480.avif 480w, /media/perfume-960.avif 960w",
+    "webpSrcSet": "/media/perfume-240.webp 240w, /media/perfume-480.webp 480w, /media/perfume-960.webp 960w",
+    "defaultAvif": "/media/perfume-960.avif",
+    "defaultWebp": "/media/perfume-960.webp",
+    "mobileWebp": "/media/perfume-240.webp",
+    "mobileAvif": "/media/perfume-240.avif"
+  },
+  "shoe": {
+    "name": "shoe",
+    "width": 1024,
+    "height": 1024,
+    "aspectRatio": "1024 / 1024",
+    "avifSrcSet": "/media/shoe-240.avif 240w, /media/shoe-480.avif 480w, /media/shoe-960.avif 960w",
+    "webpSrcSet": "/media/shoe-240.webp 240w, /media/shoe-480.webp 480w, /media/shoe-960.webp 960w",
+    "defaultAvif": "/media/shoe-960.avif",
+    "defaultWebp": "/media/shoe-960.webp",
+    "mobileWebp": "/media/shoe-240.webp",
+    "mobileAvif": "/media/shoe-240.avif"
+  }
+}
